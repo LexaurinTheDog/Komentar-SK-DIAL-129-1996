@@ -214,6 +214,13 @@ Odsek 5 určuje účastníkov konania, ak ide o pozemok, ktorý nie je vo vlastn
 
 Príklad: Vlastník odmietne ponuku stavebníka. Správny orgán vyvlastní pozemok s náhradou podľa znaleckého posudku a vlastníka s požiadavkou na vyššiu sumu odkáže na súd; žalobu musí podať do jedného roka od právoplatnosti rozhodnutia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/11/2020](https://obcan.justice.sk/content/public/item/87490f14-5d81-4613-8e00-ada0231b332e) — 3. 8. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-11-2020.md)
+  > „Kasačný súd sa pritom vo svojej rozhodovacej činnosti už zaoberal obdobnou problematikou, napr. v rozsudku sp.zn. 3Sžp/23/2013 zo dňa 11.2.2014, v ktorom konštatoval, že ,,nárok na vyššiu vyvlastňovaciu náhradu pre účely výstavby diaľnice - tak, ako táto výška vyplýva z výroku právoplatného rozhodnutia správneho orgánu, ktoré je predmetom súdneho prieskumu v správnom súdnictve - sa vyníma z právomoci správnych orgánov, a tým nepriamo i z právomoci súdov v správnom súdnictve o preskúmanie zákonnosti vyvlastňovacích rozhodnutí“
+  >
+  > „Tieto nároky si vlastník uplatňuje v civilnom sporovom konaní žalobou proti stavebníkovi diaľnice, resp. proti tomu, v prospech koho k vyvlastneniu došlo.“
+
 ### § 9 — Prechodné ustanovenie
 
 **Znenie predpisu:**
